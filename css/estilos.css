@@ -328,3 +328,51 @@ form button {
 }
 
 /* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
+
+#historia {
+  background-color: hsl(210, 50%, 20%);
+  color: #ffffff;
+  padding: 40px 30px;
+  border: 4px dashed #f1c40f;
+  border-radius: 16px;
+}
+
+#historia h2 {
+  color: #f1c40f;
+}
+
+#historia h2 + p {
+  color: #ecf0f1;
+}
+
+.historia-imagenes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.historia-imagenes img {
+  width: 300px;
+  height: 200px;
+  max-width: 100%;
+  margin: 10px;
+  border-color: #f1c40f;
+  transition: transform 0.3s;
+}
+
+/* Efecto visual :hover */
+.historia-imagenes img:hover {
+  transform: scale(1.08);
+  border-color: #e67e22;
+}
+
+#historia a {
+  color: #f1c40f;
+  font-weight: bold;
+}
+
+#historia a:hover {
+  color: #ffffff;
+  background-color: #e67e22;
+}
