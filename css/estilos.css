@@ -211,4 +211,47 @@ tr:hover td {
   background-color: #fdebd0;
 }
 
+/* Formulario */
+form {
+  width: 80%;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 25px;
+  border: 1px solid #cccccc;
+  border-radius: 10px;
+  background-color: #ffffff;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #999999;
+  border-radius: 5px;
+}
+
+/* Pseudoclase :focus */
+input:focus,
+textarea:focus {
+  border: 2px solid #3498db;
+  background-color: #eaf2f8;
+  outline: none;
+}
+
+form button {
+  margin-right: 8px;
+}
+
+.redes {
+  text-align: center;
+}
+
+.redes a {
+  margin: 0 10px;
+}
+
 /* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
