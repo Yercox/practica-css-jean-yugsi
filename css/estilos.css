@@ -131,4 +131,56 @@ ul li:nth-child(2) {
   background-color: #eeeeee;
 }
 
+/* Tarjetas */
+.tarjetas {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tarjeta {
+  width: 300px;
+  min-height: 140px;
+  padding: 20px;
+  border-width: 2px;
+  border-style: solid;
+  border-color: #3498db;
+  border-radius: 12px;
+  margin: 20px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+  background-color: #ffffff;
+}
+
+.tarjeta:hover {
+  border-color: #e67e22;
+  background-color: #fff3e0;
+}
+
+/* Tabla */
+table {
+  width: 90%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #333333;
+  padding: 12px;
+  text-align: center;
+}
+
+th {
+  background-color: #17324d;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #eeeeee;
+}
+
+tr:hover td {
+  background-color: #fdebd0;
+}
+
 /* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
