@@ -47,4 +47,88 @@ nav a:hover {
 
 /* ===== MENÚ, GALERÍA Y CONTACTO ===== */
 
+main {
+  width: 90%;
+  max-width: 1100px;
+  height: auto;
+  margin: 20px auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 25px;
+  margin: 20px 0;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+}
+
+/* Selector de ID */
+#nosotros {
+  background-color: #fff8e1;
+  padding: 30px;
+}
+
+h2 {
+  color: #c0392b;
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+h3 {
+  margin: 15px 0 8px;
+}
+
+/* Selector descendiente */
+section p {
+  font-size: 16px;
+  font-style: normal;
+  line-height: 1.8;
+  word-spacing: 2px;
+}
+
+/* Selector hermano adyacente */
+h2 + p {
+  color: #555555;
+  font-size: 18px;
+}
+
+/* Selector hermanos generales */
+h2 ~ p {
+  letter-spacing: 1px;
+}
+
+.destacado {
+  color: hsl(25, 80%, 45%);
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+a {
+  color: #c0392b;
+}
+
+a:hover {
+  color: #e67e22;
+  text-decoration: underline;
+}
+
+/* Pseudoclases en lista: first-child, last-child, nth-child */
+ul {
+  margin: 10px 0 15px 25px;
+  line-height: 2;
+}
+
+ul li:first-child {
+  color: green;
+}
+
+ul li:last-child {
+  color: red;
+}
+
+ul li:nth-child(2) {
+  background-color: #eeeeee;
+}
+
 /* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
