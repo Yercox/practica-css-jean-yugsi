@@ -83,6 +83,41 @@ nav a:hover {
   text-decoration: underline;
 }
 
+.lema {
+  font-size: 20px;
+  font-style: italic;
+  word-spacing: 3px;
+  color: hsl(48, 90%, 60%);
+}
+
+.boton,
+button {
+  display: inline-block;
+  background-color: #f1c40f;
+  color: #2b2b2b;
+  border: none;
+  padding: 12px 28px;
+  margin-top: 15px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton:hover,
+button:hover {
+  background-color: #e67e22;
+  color: white;
+}
+
+/* Pseudoclase :active */
+.boton:active,
+button:active {
+  background-color: #17324d;
+  color: white;
+}
+
 /* ===== MENÚ, GALERÍA Y CONTACTO ===== */
 
 /* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
