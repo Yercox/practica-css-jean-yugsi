@@ -1,0 +1,50 @@
+/* ==========================================================
+   Burger Rush - Hoja de estilos externa
+   ========================================================== */
+
+/* Selector universal */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Selector de etiqueta */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333333;
+}
+
+footer {
+  background-color: #2b2b2b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* ===== ENCABEZADO Y NAVEGACIÓN ===== */
+
+/* Encabezado */
+header {
+  background-color: #17324d;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+/* Navegación */
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+/* Efecto al pasar el cursor */
+nav a:hover {
+  color: #f1c40f;
+}
+
+/* ===== MENÚ, GALERÍA Y CONTACTO ===== */
+
+/* ===== NUEVA SECCIÓN: NUESTRA HISTORIA ===== */
