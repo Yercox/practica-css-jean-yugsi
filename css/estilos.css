@@ -157,6 +157,34 @@ ul li:nth-child(2) {
   background-color: #fff3e0;
 }
 
+/* Imágenes */
+img {
+  border: 3px solid #17324d;
+  border-radius: 10px;
+}
+
+/* Galería */
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.galeria img {
+  width: 250px;
+  height: 180px;
+  min-width: 150px;
+  max-width: 100%;
+  margin: 10px;
+  border: 2px solid #cccccc;
+  border-radius: 10px;
+}
+
+.galeria img:hover {
+  opacity: 0.7;
+  border-color: #e67e22;
+}
+
 /* Tabla */
 table {
   width: 90%;
